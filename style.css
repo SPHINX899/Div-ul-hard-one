@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(207, 201, 193);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+
+.container{
+    background-color: white;
+    gap: 50px;
+    padding: 40px;
+}
+
+.div1{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.btn{
+    border: 1px solid black;
+    border-radius: 18px;
+}
+.card2 p{
+    font-weight: bold;
+    font-size: 15px;
+   color: rgb(175, 168, 168);
+}
+.buttons{
+margin-top: 70px;
+}
+.divs{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+    background-color: #f0f7ff;
+    padding: 14px;
+    border: none;
+    border-radius: 20px;
+}
+.card3{
+    font-size: 16px;
+
+}
+
+.card4{
+    font-size: 13px;
+    color: #a3abb6;
+    font-weight: bold;
+}
+
+.card5 button{
+    border: none;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(72, 82, 223);
+    color: white;
+}
